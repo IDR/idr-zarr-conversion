@@ -309,7 +309,7 @@
       "@id": "#specimen-imaging-preparation-protocol-idr0114-lindsay-hdbr-experimenta",
       "@type": "bia:SpecimenImagingPreparationProtocol",
       "name": "Specimen imaging preparation protocol",
-      "description": "TODO!"
+      "description": "Several research tissue banks have been created in the UK and elsewhere to enable researchers to gain access to human embryonic and fetal samples. These banks collect tissue in a systematic fashion and conform to the highest ethical standards and research governance."
     },
     {
       "@id": "https://doi.org/10.1242/dev.122820",

@@ -309,7 +309,7 @@
       "@id": "#specimen-imaging-preparation-protocol-idr0164-alzubi-hdbr-experimenta",
       "@type": "bia:SpecimenImagingPreparationProtocol",
       "name": "Specimen imaging preparation protocol",
-      "description": "TODO!"
+      "description": "Fetal brains were rapidly isolated and fixed for at least 24 h at 4°C in 4% formaldehyde (from paraformaldehyde powder, Sigma Aldrich, Poole, UK) in 0.1 M phosphate-buffered saline (PBS). 8 PCW embryos were similarly fixed and sectioned whole. The exact post-mortem interval to fixation is unknown but is in the range of 1–12 h. After fixation, embryos, whole, or half fetal brains were dehydrated in graded ethanol (70% for 15 min, 100% for 45 min, 2 × 100% for 60 min) at room temperature (RT). The larger fixed brains were dissected into blocks of approximately equal size, with the number depending on the size of the brain. Blocks were then incubated in xylene for 2 h before embedding in paraffin (Excelsior AS Tissue Processor, Thermo Scientific). Brain tissue blocks were cut into 8 μm thick sections (Leica RM 2235 microtome) mounted onto Superfrost+ slides (Thermo Fisher Scientific) and used for immunostaining and RNAScope in situ hybridization.\n\nRNAScope in situ hybridization images were captured using Leica SCN400 Slide Scanner. Fluorescent images were obtained with a Zeiss Axioimager Z2 apotome. Processing of images, which included only adjustment of brightness and sharpness, was achieved using the Adobe Photoshop CS6 software."
     },
     {
       "@id": "https://doi.org/10.1111/joa.13644",

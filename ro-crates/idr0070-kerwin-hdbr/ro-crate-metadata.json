@@ -309,7 +309,7 @@
       "@id": "#specimen-imaging-preparation-protocol-idr0070-kerwin-hdbr-experimenta",
       "@type": "bia:SpecimenImagingPreparationProtocol",
       "name": "Specimen imaging preparation protocol",
-      "description": "TODO!"
+      "description": "Human embryonic and fetal tissues were obtained from the MRC-Wellcome Trust Human Developmental Biology Resource (http://www.hdbr.org; Lindsay & Copp, 2005), Institute of Human Genetics, Newcastle University. The samples were collected with appropriate maternal consents and ethical approval by the Newcastle and North Tyneside Research Ethics Committee. Embryos were staged and fixed overnight in 4% paraformaldehyde at 4 °C before being stored in 70% ethanol prior to OPT imaging or wax embedding and sectioning at 8 μm. Placental tissue was sampled for karyotype analysis prior to fixation of the embryo tissue.\n\nSections were mounted two to a slide, and alternate one-in-10 slide series were stained with antibodies against PAX6 (PRB-278P, Covance), GAD65 (ab49830, Abcam) and OLIG2 (AB9610, Millipore), using standard techniques. The reaction was visualized with diamino benzidine and the sections lightly counterstained with toluidine blue."
     },
     {
       "@id": "https://doi.org/10.1111/j.1469-7580.2010.01290.x",

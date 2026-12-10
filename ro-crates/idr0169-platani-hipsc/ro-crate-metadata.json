@@ -1,0 +1,3585 @@
+{
+  "@context": [
+    "https://w3id.org/ro/crate/1.1/context",
+    {
+      "@type": {
+        "@container": "@set"
+      },
+      "accessionId": {
+        "@id": "bia:accessionId"
+      },
+      "acknowledgement": {
+        "@id": "bia:acknowledgement"
+      },
+      "additionalType": {
+        "@id": "schema:additionalType"
+      },
+      "address": {
+        "@id": "schema:address"
+      },
+      "annotationCoverage": {
+        "@id": "bia:annotationCoverage"
+      },
+      "annotationCriteria": {
+        "@id": "bia:annotationCriteria"
+      },
+      "annotationMethod": {
+        "@id": "bia:annotationMethod",
+        "@container": "@set"
+      },
+      "annotationSourceIndicator": {
+        "@id": "bia:annotationSourceIndicator"
+      },
+      "associatedAnnotationMethod": {
+        "@id": "bia:associatedAnnotationMethod",
+        "@container": "@set"
+      },
+      "associatedBiologicalEntity": {
+        "@id": "bia:associatedBiologicalEntity",
+        "@container": "@set"
+      },
+      "associatedCreationProcess": {
+        "@id": "bia:associatedCreationProcess"
+      },
+      "associatedImageAcquisitionProtocol": {
+        "@id": "bia:associatedImageAcquisitionProtocol",
+        "@container": "@set"
+      },
+      "associatedImageAnalysisMethod": {
+        "@id": "bia:associatedAnalysisMethod",
+        "@container": "@set"
+      },
+      "associatedImageCorrelationMethod": {
+        "@id": "bia:associatedCorrelationMethod",
+        "@container": "@set"
+      },
+      "associatedProtocol": {
+        "@id": "bia:associatedProtocol",
+        "@container": "@set"
+      },
+      "associatedSourceImage": {
+        "@id": "bia:associatedSourceImage",
+        "@container": "@set"
+      },
+      "associatedSpecimen": {
+        "@id": "bia:associatedSubject"
+      },
+      "associatedSpecimenImagingPreparationProtocol": {
+        "@id": "bia:associatedImagingPreparationProtocol",
+        "@container": "@set"
+      },
+      "author": {
+        "@id": "schema:author",
+        "@container": "@set"
+      },
+      "authorNames": {
+        "@id": "bia:authorNames"
+      },
+      "bia": "http://bia/",
+      "biologicalEntity": {
+        "@id": "bia:sampleOf",
+        "@container": "@set"
+      },
+      "channelBiologicalEntity": {
+        "@id": "bia:channelBiologicalEntity"
+      },
+      "channelContentDescription": {
+        "@id": "bia:channelContentDescription"
+      },
+      "column": {
+        "@id": "csvw:column",
+        "@container": "@set"
+      },
+      "columnName": {
+        "@id": "csvw:name"
+      },
+      "commonName": {
+        "@id": "http://rs.tdwg.org/dwc/terms/vernacularName"
+      },
+      "csvw": "http://www.w3.org/ns/csvw#",
+      "datePublished": {
+        "@id": "schema:datePublished"
+      },
+      "dc": "http://purl.org/dc/terms/",
+      "description": {
+        "@id": "schema:description"
+      },
+      "doi": {
+        "@id": "bia:doi"
+      },
+      "email": {
+        "@id": "schema:email"
+      },
+      "experimentalVariableDescription": {
+        "@id": "bia:experimentalVariableDescription",
+        "@container": "@set"
+      },
+      "extrinsicVariableDescription": {
+        "@id": "bia:extrinsicVariableDescription",
+        "@container": "@set"
+      },
+      "fbbiId": {
+        "@id": "bia:fbbiId",
+        "@container": "@set"
+      },
+      "featuresAnalysed": {
+        "@id": "bia:featuresAnalysed"
+      },
+      "fiducialsUsed": {
+        "@id": "bia:fiducialsUsed"
+      },
+      "funder": {
+        "@id": "schema:funder",
+        "@container": "@set"
+      },
+      "funding": {
+        "@id": "schema:funding",
+        "@container": "@set"
+      },
+      "growthProtocol": {
+        "@id": "bia:growthProtocol"
+      },
+      "hasPart": {
+        "@id": "schema:hasPart",
+        "@container": "@set"
+      },
+      "identifier": {
+        "@id": "schema:identifier"
+      },
+      "imageAcquisitionProtocol": {
+        "@id": "bia:imageAcquisitionProtocol",
+        "@container": "@set"
+      },
+      "imagingInstrumentDescription": {
+        "@id": "bia:imagingInstrumentDescription"
+      },
+      "imagingMethodName": {
+        "@id": "bia:imagingMethodName",
+        "@container": "@set"
+      },
+      "imagingPreparationProtocol": {
+        "@id": "bia:imagingPreparationProtocol",
+        "@container": "@set"
+      },
+      "inputImage": {
+        "@id": "bia:inputImage",
+        "@container": "@set"
+      },
+      "intrinsicVariableDescription": {
+        "@id": "bia:intrinsicVariableDescription",
+        "@container": "@set"
+      },
+      "keywords": {
+        "@id": "schema:keywords",
+        "@container": "@set"
+      },
+      "license": {
+        "@id": "schema:license"
+      },
+      "memberOf": {
+        "@id": "schema:memberOf",
+        "@container": "@set"
+      },
+      "methodType": {
+        "@id": "bia:annotationMethodType",
+        "@container": "@set"
+      },
+      "name": {
+        "@id": "schema:name"
+      },
+      "organismClassification": {
+        "@id": "schema:taxonomicRange",
+        "@container": "@set"
+      },
+      "propertyUrl": {
+        "@id": "csvw:propertyUrl"
+      },
+      "protocol": {
+        "@id": "bia:protocol",
+        "@container": "@set"
+      },
+      "pubmedId": {
+        "@id": "bia:pubmedId"
+      },
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "relatedPublication": {
+        "@id": "bia:relatedPublication",
+        "@container": "@set"
+      },
+      "resultOf": {
+        "@id": "bia:resultOf"
+      },
+      "role": {
+        "@id": "bia:role",
+        "@container": "@set"
+      },
+      "schema": "http://schema.org/",
+      "scientificName": {
+        "@id": "http://rs.tdwg.org/dwc/terms/scientificName"
+      },
+      "seeAlso": {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+        "@container": "@set"
+      },
+      "signalChannelInformation": {
+        "@id": "bia:signalChannelInformation",
+        "@container": "@set"
+      },
+      "signalContrastMechanismDescription": {
+        "@id": "bia:signalContrastMechanismDescription"
+      },
+      "spatialInformation": {
+        "@id": "bia:spatialInformation"
+      },
+      "subject": {
+        "@id": "bia:subject"
+      },
+      "tableSchema": {
+        "@id": "csvw:tableSchema"
+      },
+      "transformationDescription": {
+        "@id": "bia:transformationDescription"
+      },
+      "transformationMatrix": {
+        "@id": "bia:transformationMatrix"
+      },
+      "website": {
+        "@id": "bia:website"
+      },
+      "yearPublished": {
+        "@id": "bia:yearPublished"
+      }
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "NCBI:txid9606",
+      "@type": "bia:Taxon",
+      "scientificName": "Homo sapiens",
+      "commonName": "human"
+    },
+    {
+      "@id": "#biosample-1",
+      "@type": "bia:BioSample",
+      "name": "cell",
+      "description": "cell",
+      "organismClassification": [
+        {
+          "@id": "NCBI:txid9606"
+        }
+      ]
+    },
+    {
+      "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy",
+      "@type": "bia:ImageAcquisitionProtocol",
+      "name": "wide-field fluorescence microscopy",
+      "description": "wide-field fluorescence microscopy",
+      "imagingInstrumentDescription": "wide-field fluorescence microscopy",
+      "imagingMethodName": [
+        "wide-field fluorescence microscopy"
+      ],
+      "fbbiId": [
+        "FBbi_00100013"
+      ]
+    },
+    {
+      "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena",
+      "@type": "bia:SpecimenImagingPreparationProtocol",
+      "name": "Specimen imaging preparation protocol",
+      "description": "M&M of corresponding publication.\n\nCell painting (Mitotracker-Deep red, Syto 14-green,Concavalin A-alexa488 ,DAPI,phalloidin alexa 594),Incell GE healthcare, Incell software, custom OMERO, Cell profiler.\n\nCell profiler version 2 and 3."
+    },
+    {
+      "@id": "https://doi.org/10.1371/journal.pone.0323953",
+      "@type": "bia:Publication",
+      "name": "Screening for variable drug responses using human iPSC cohorts",
+      "doi": "https://doi.org/10.1371/journal.pone.0323953",
+      "pubmedId": "40445916",
+      "authorNames": "Platani M, Jiang H, Davidson L, Hariharan S, Doyonnas R, Lamond AI, Swedlow JR"
+    },
+    {
+      "@id": "#affiliation-molecular-cell-and-developmental-biology-school-of-life-sciences-university-of-dundee-dundee-scotland-united-kingdom",
+      "@type": [
+        "Organisation",
+        "bia:Affiliation"
+      ],
+      "name": "Molecular Cell and Developmental Biology, School of life Sciences, University of Dundee, Dundee, Scotland, United Kingdom"
+    },
+    {
+      "@id": "#author-0",
+      "@type": [
+        "Person",
+        "bia:Contributor"
+      ],
+      "name": "Platani M",
+      "role": [
+        "author"
+      ]
+    },
+    {
+      "@id": "#author-1",
+      "@type": [
+        "Person",
+        "bia:Contributor"
+      ],
+      "name": "Jiang H",
+      "role": [
+        "author"
+      ]
+    },
+    {
+      "@id": "#author-2",
+      "@type": [
+        "Person",
+        "bia:Contributor"
+      ],
+      "name": "Davidson L",
+      "role": [
+        "author"
+      ]
+    },
+    {
+      "@id": "#author-3",
+      "@type": [
+        "Person",
+        "bia:Contributor"
+      ],
+      "name": "Hariharan S",
+      "role": [
+        "author"
+      ]
+    },
+    {
+      "@id": "#author-4",
+      "@type": [
+        "Person",
+        "bia:Contributor"
+      ],
+      "name": "Doyonnas R",
+      "role": [
+        "author"
+      ]
+    },
+    {
+      "@id": "#author-5",
+      "@type": [
+        "Person",
+        "bia:Contributor"
+      ],
+      "name": "Lamond AI",
+      "role": [
+        "author"
+      ]
+    },
+    {
+      "@id": "#author-6",
+      "@type": [
+        "Person",
+        "bia:Contributor"
+      ],
+      "name": "Swedlow JR",
+      "memberOf": [
+        {
+          "@id": "#affiliation-molecular-cell-and-developmental-biology-school-of-life-sciences-university-of-dundee-dundee-scotland-united-kingdom"
+        }
+      ],
+      "role": [
+        "author"
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002448",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002448",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002449",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002449",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002450",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002450",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002452",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002452",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002453",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002453",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002454",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002454",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002467",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002467",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002468",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002468",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002469",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002469",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002471",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002471",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002472",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002472",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002473",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002473",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002478",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002478",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002479",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002479",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002480",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002480",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002482",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002482",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002483",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002483",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002484",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002484",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002496",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002496",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002497",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002497",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002498",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002498",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002500",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002500",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002501",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002501",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002502",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002502",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002508",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002508",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002509",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002509",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002510",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002510",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002512",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002512",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002513",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002513",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002514",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002514",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002542",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002542",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002543",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002543",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002544",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002544",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002546",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002546",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002547",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002547",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002548",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002548",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002582",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002582",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002583",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002583",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002584",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002584",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002586",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002586",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002587",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002587",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002588",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002588",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002609",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002609",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002611",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002611",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002613",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002613",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002614",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002614",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002615",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002615",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002624",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002624",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002625",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002625",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002626",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002626",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002628",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002628",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002629",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002629",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002630",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002630",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002645",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002645",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002646",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002646",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002648",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002648",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002649",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002649",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002650",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002650",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002666",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002666",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002667",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002667",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002668",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002668",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002670",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002670",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002671",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002671",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002672",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002672",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002686",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002686",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002687",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002687",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002688",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002688",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002690",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002690",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002691",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002691",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002692",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002692",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002706",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002706",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002707",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002707",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002708",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002708",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002710",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002710",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002711",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002711",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002712",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002712",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002722",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002722",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002723",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002723",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002724",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002724",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002726",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002726",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002727",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002727",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002728",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002728",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002768",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002768",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002769",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002769",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002770",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002770",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002772",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002772",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002773",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002773",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002774",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002774",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002785",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002785",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002786",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002786",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002787",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002787",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002789",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002789",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002790",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002790",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0002791",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0002791",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003029",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003029",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003030",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003030",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003031",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003031",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003033",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003033",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003034",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003034",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003035",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003035",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003037",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003037",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003038",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003038",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003039",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003039",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003041",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003041",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003042",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003042",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003043",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003043",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003046",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003046",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003047",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003047",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003048",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003048",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003050",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003050",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003051",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003051",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003052",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003052",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003055",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003055",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003056",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003056",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003057",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003057",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003059",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003059",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003060",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003060",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "#Plate-NPSCDD0003061",
+      "@type": [
+        "Dataset",
+        "bia:Dataset"
+      ],
+      "name": "NPSCDD0003061",
+      "associatedBiologicalEntity": [
+        {
+          "@id": "#biosample-1"
+        }
+      ],
+      "associatedSpecimenImagingPreparationProtocol": [
+        {
+          "@id": "#specimen-imaging-preparation-protocol-idr0169-platani-hipsc-screena"
+        }
+      ],
+      "associatedImageAcquisitionProtocol": [
+        {
+          "@id": "#image-acquisition-protocol-wide-field-fluorescence-microscopy"
+        }
+      ]
+    },
+    {
+      "@id": "./",
+      "@type": [
+        "Dataset",
+        "bia:Study"
+      ],
+      "name": "Screening for variable drug responses using human iPSC cohorts",
+      "description": "We have developed a laboratory-based drug screening platform that uses a cohort of human induced pluripotent stem cell (hiPSC) lines, derived from different donors, to predict variable drug responses of potential clinical relevance. This builds on recent findings that pluripotent hiPSC lines express a broad repertoire of gene transcripts and proteins, whose expression levels reflect the genetic identity of the donor. We demonstrate that a cohort of hiPSC lines from different donors can be screened efficiently in their pluripotent state, using high-throughput Cell Painting assays. Variable phenotypic responses between hiPSC lines were detected with a wide range of clinically approved drugs, in use across multiple disease areas. Furthermore, information on mechanisms of drug-cell interactions underlying the observed variable responses was derived by using quantitative proteomic analysis to compare sets of hiPSC lines that had been stratified objectively, based upon variable response, Cell Painting data. We propose that information derived from comparative drug screening, using curated libraries of hiPSC lines from different donors, can help to improve the delivery of safe new drugs suitable for a broad range of genetic backgrounds and sexual diversity within human populations.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "datePublished": "TODO",
+      "author": [
+        {
+          "@id": "#author-0"
+        },
+        {
+          "@id": "#author-1"
+        },
+        {
+          "@id": "#author-2"
+        },
+        {
+          "@id": "#author-3"
+        },
+        {
+          "@id": "#author-4"
+        },
+        {
+          "@id": "#author-5"
+        },
+        {
+          "@id": "#author-6"
+        }
+      ],
+      "keywords": [
+        "wide-field fluorescence microscopy",
+        "HCS"
+      ],
+      "hasPart": [
+        {
+          "@id": "#Plate-NPSCDD0002448"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002449"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002450"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002452"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002453"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002454"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002467"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002468"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002469"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002471"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002472"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002473"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002478"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002479"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002480"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002482"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002483"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002484"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002496"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002497"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002498"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002500"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002501"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002502"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002508"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002509"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002510"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002512"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002513"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002514"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002542"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002543"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002544"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002546"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002547"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002548"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002582"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002583"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002584"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002586"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002587"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002588"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002609"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002611"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002613"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002614"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002615"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002624"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002625"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002626"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002628"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002629"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002630"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002645"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002646"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002648"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002649"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002650"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002666"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002667"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002668"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002670"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002671"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002672"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002686"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002687"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002688"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002690"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002691"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002692"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002706"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002707"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002708"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002710"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002711"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002712"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002722"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002723"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002724"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002726"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002727"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002728"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002768"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002769"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002770"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002772"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002773"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002774"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002785"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002786"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002787"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002789"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002790"
+        },
+        {
+          "@id": "#Plate-NPSCDD0002791"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003029"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003030"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003031"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003033"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003034"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003035"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003037"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003038"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003039"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003041"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003042"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003043"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003046"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003047"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003048"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003050"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003051"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003052"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003055"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003056"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003057"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003059"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003060"
+        },
+        {
+          "@id": "#Plate-NPSCDD0003061"
+        },
+        {
+          "@id": "file_list.tsv"
+        }
+      ],
+      "accessionId": "IDR0169",
+      "doi": "TODO",
+      "pubmedId": "40445916",
+      "imagingMethodName": [
+        "wide-field fluorescence microscopy"
+      ],
+      "relatedPublication": [
+        {
+          "@id": "https://doi.org/10.1371/journal.pone.0323953"
+        }
+      ]
+    },
+    {
+      "@id": "_:ts0",
+      "@type": [
+        "csvw:Schema"
+      ],
+      "column": [
+        {
+          "@id": "_:col0"
+        },
+        {
+          "@id": "_:col1"
+        },
+        {
+          "@id": "_:col2"
+        },
+        {
+          "@id": "_:col3"
+        }
+      ]
+    },
+    {
+      "@id": "_:col0",
+      "@type": [
+        "csvw:Column"
+      ],
+      "columnName": "file_path",
+      "propertyUrl": "http://bia/filePath"
+    },
+    {
+      "@id": "_:col1",
+      "@type": [
+        "csvw:Column"
+      ],
+      "columnName": "dataset",
+      "propertyUrl": "http://schema.org/isPartOf"
+    },
+    {
+      "@id": "_:col2",
+      "@type": [
+        "csvw:Column"
+      ],
+      "columnName": "type",
+      "propertyUrl": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+    },
+    {
+      "@id": "_:col3",
+      "@type": [
+        "csvw:Column"
+      ],
+      "columnName": "size_in_bytes",
+      "propertyUrl": "http://bia/fileSize"
+    },
+    {
+      "@id": "file_list.tsv",
+      "@type": [
+        "File",
+        "bia:FileList",
+        "csvw:Table"
+      ],
+      "tableSchema": {
+        "@id": "_:ts0"
+      }
+    }
+  ]
+}

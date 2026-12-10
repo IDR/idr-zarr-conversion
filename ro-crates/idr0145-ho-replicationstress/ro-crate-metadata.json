@@ -812,6 +812,11 @@
       ]
     },
     {
+      "@id": "https://idr.openmicroscopy.org/study/idr0145",
+      "@type": "bia:ExternalReference",
+      "description": "Original study in the Image Data Resource (IDR)"
+    },
+    {
       "@id": "_:ts0",
       "@type": [
         "csvw:Schema"

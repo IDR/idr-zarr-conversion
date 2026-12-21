@@ -397,16 +397,22 @@ def get_child_files(
     prefix = f"{letter_dir}/" if letter_dir else ""
 
     if container_type == "screen":
-        # Use the first well's image to get a source file path for convert.sh
-        first_page = idr_get(f"/m/plates/{child_id}/wells/", limit=1, offset=0)
-        wells = first_page.get("data", [])
+        # Use the first imaged well's image to get a source file path for
+        # convert.sh; leading wells (e.g. A1) can be empty.
         source_path = None
-        image_id = None
-        if wells:
-            well_samples = wells[0].get("WellSamples", [])
-            if well_samples:
-                image_id = well_samples[0]["Image"]["@id"]
-                source_path, is_zarr = get_source_path(image_id)
+        offset = 0
+        while True:
+            page = idr_get(f"/m/plates/{child_id}/wells/", limit=100, offset=offset)
+            wells = page.get("data", [])
+            image_id = next(
+                (w["WellSamples"][0]["Image"]["@id"] for w in wells if w.get("WellSamples")),
+                None,
+            )
+            if image_id is not None or len(wells) < 100:
+                break
+            offset += 100
+        if image_id is not None:
+            source_path, is_zarr = get_source_path(image_id)
         if source_path is None:
             return []
         if is_zarr:

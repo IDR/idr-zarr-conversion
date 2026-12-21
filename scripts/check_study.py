@@ -40,6 +40,7 @@ BOOKKEEPING_FILES = {
 }
 
 URL_RE = re.compile(r"^[a-z][a-z0-9+.-]*://", re.I)
+IDR_STUDY_URL = "https://idr.openmicroscopy.org/study/"
 
 
 def expected_output_dir(study_dir: Path, target_dir: str) -> Path:
@@ -241,9 +242,22 @@ def check_ro_crate(study_dir: Path) -> int:
         if "bia:Study" not in root_type:
             print(f"  root entity is not a bia:Study (@type={root_type})")
             problems += 1
-        if not root.get("accessionId"):
+        accession = root.get("accessionId")
+        if not accession:
             print("  root entity has no accessionId")
             problems += 1
+        see_also = [
+            s.get("@id") for s in root.get("seeAlso") or [] if isinstance(s, dict)
+        ]
+        if accession:
+            expected = f"{IDR_STUDY_URL}{accession.lower()}"
+            if expected not in see_also:
+                print(f"  root entity has no seeAlso link to {expected}")
+                problems += 1
+        for ref in see_also:
+            if ref not in ids:
+                print(f"  seeAlso target has no entity in @graph: {ref}")
+                problems += 1
     if "file_list.tsv" not in ids:
         print("  no file_list.tsv entity in @graph")
         problems += 1

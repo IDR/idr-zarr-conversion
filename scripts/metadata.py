@@ -40,6 +40,7 @@ from idr_client import (
 
 BIA_CONTEXT_PATH = Path(__file__).resolve().parent / "bia_context.json"
 DEFAULT_LICENSE = "https://creativecommons.org/licenses/by/4.0/"
+IDR_STUDY_URL = "https://idr.openmicroscopy.org/study/"
 
 
 def load_bia_context() -> list | dict:
@@ -213,6 +214,10 @@ def derive_accession_id(study: dict, container_name: str) -> str:
     if accession:
         return accession.upper()
     return container_name.split("/")[0].split("-")[0].upper()
+
+
+def idr_study_link(accession_id: str) -> str:
+    return f"{IDR_STUDY_URL}{accession_id.lower()}"
 
 
 def collect_imaging_methods(study: dict, containers_info: list) -> list[str]:
@@ -393,6 +398,7 @@ def build_crate(
     author_entities, affiliation_entities = build_authors(authors_str, study)
     author_refs = [{"@id": a["@id"]} for a in author_entities]
     accession_id = derive_accession_id(study, containers_info[0]["container_name"])
+    idr_study_url = idr_study_link(accession_id)
 
     graph = []
 
@@ -608,7 +614,7 @@ def build_crate(
         "hasPart": has_part,
         "accessionId": accession_id,
         "funding": [],
-        "seeAlso": [],
+        "seeAlso": [{"@id": idr_study_url}],
     }
     if data_doi:
         root_entity["doi"] = data_doi
@@ -632,6 +638,11 @@ def build_crate(
     graph.extend(author_entities)
     graph.extend(dataset_entities)
     graph.append(root_entity)
+    graph.append({
+        "@id": idr_study_url,
+        "@type": "bia:ExternalReference",
+        "description": "Original study in the Image Data Resource (IDR)",
+    })
 
     # File list schema and entity (only if files exist)
     if file_list_rows:
